@@ -1,5 +1,17 @@
 # SkillShift.AI - Banco de Dados Oracle
 
+## Sumario
+1. [Visao geral e arquitetura](#1-visao-geral-e-arquitetura)  
+2. [Estrutura de pastas e artefatos](#2-estrutura-de-pastas-e-artefatos)  
+3. [Componentes funcionais](#3-componentes-funcionais)  
+4. [Pre-requisitos](#4-pre-requisitos)  
+5. [Fluxo sugerido de execucao](#5-fluxo-sugerido-de-execucao)  
+6. [Dicionario de dados resumido](#6-dicionario-de-dados-resumido)  
+7. [Consultas de referencia](#6-consultas-de-referencia)  
+8. [Como apresentar na avaliacao](#7-como-apresentar-na-avaliacao)  
+9. [Boas praticas e evolucoes sugeridas](#8-boas-praticas-e-evolucoes-sugeridas)  
+10. [Regras de negocio](#9-regras-de-negocio)
+
 ## 1. Visao geral e arquitetura
 SkillShift.AI e uma plataforma inteligente de requalificacao profissional projetada para apoiar trabalhadores em risco de substituicao por automacao e orientar profissionais que buscam novas habilidades alinhadas ao mercado tecnologico atual. A solucao combina:
 - **Backend Java/Quarkus:** regras de negocio, seguranca, autenticacao e exposicao de uma API REST.
